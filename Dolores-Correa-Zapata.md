@@ -1,4 +1,3 @@
-## Dolores Correa Zapata
 ### La Mujer Científica
 ### Poema en dos cantos
 <br>
