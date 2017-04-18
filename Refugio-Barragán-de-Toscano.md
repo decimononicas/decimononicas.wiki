@@ -55,8 +55,10 @@
 <p>¿Creeréis que murió sin duda?</p>
 <p>No, señor, hubo una viuda</p>
 <p>que aprovechó su lección.</p>
-<br>
-<br>
-<p><i>*Diario del Hogar</i>. Año VII. Número 173. México. 5 de abril de 1888. p. 2.<p>
-<p>Transcripción y edición: Haydeé Salmones.<p>
+
+******
+
+** <i>Diario del Hogar</i>. Año VII. Número 173. México. 5 de abril de 1888. p. 2.
+
+Transcripción y edición: Haydeé Salmones.
 
