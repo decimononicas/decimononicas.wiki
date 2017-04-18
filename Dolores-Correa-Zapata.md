@@ -941,6 +941,9 @@
   <p>saludable manantial.</p>
   <p><br /></p>
   <p>México, 1886.</p>
+
 ********
-  <p>* El canto I se publicó íntegro en <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 30. 1 de julio de 1880. pp. 358-359. El canto II se publicó en partes en <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 30. 1 de julio de 1880. pp. 360. / <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 31. 8 de julio de 1880. pp. 370-372. / <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 32. 15 de julio de 1880. pp. 383-384. / <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 33. 22 de julio de 1880. pp. 394-396.</p>
-<p> Transcripción y edición: Haydeé Salmones. </p>
+
+** El canto I se publicó íntegro en <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 30. 1 de julio de 1880. pp. 358-359. El canto II se publicó en partes en <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 30. 1 de julio de 1880. pp. 360. / <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 31. 8 de julio de 1880. pp. 370-372. / <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 32. 15 de julio de 1880. pp. 383-384. / <i>Violetas del Anáhuac</i>. Año I. Tomo I. Núm. 33. 22 de julio de 1880. pp. 394-396.
+
+Transcripción y edición: Haydeé Salmones.
