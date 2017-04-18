@@ -1,4 +1,3 @@
-# Refugio Barragán de Toscano
 ## "La lección"
 <br>
 <br>
